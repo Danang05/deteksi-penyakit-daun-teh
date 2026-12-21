@@ -1,0 +1,24 @@
+{
+  "dataset": "Tea_Leaf_Disease",
+  "classes": [
+    "algal_spot",
+    "brown_blight",
+    "gray_blight",
+    "healthy",
+    "helopeltis",
+    "red_spot"
+  ],
+  "scenario": 2,
+  "scenario_name": "Skenario 2 (augmentasi)",
+  "seed": 42,
+  "weights_dtype": "float16",
+  "n_test_images": 1174,
+  "test_accuracy": {
+    "ResNet50": 98.13,
+    "DenseNet121": 99.57,
+    "EfficientNetB0": 99.49,
+    "Soft Voting": 99.57,
+    "Hard Voting": 99.49,
+    "Stacking": 99.74
+  }
+}

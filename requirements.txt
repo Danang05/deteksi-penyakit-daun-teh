@@ -1,0 +1,10 @@
+# Build CPU-only supaya muat di Streamlit Community Cloud (torch default dari PyPI berisi pustaka CUDA multi-GB)
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
+streamlit==1.68.0
+numpy
+pandas
+pillow
+jinja2
+altair
